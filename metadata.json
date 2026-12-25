@@ -1,0 +1,6 @@
+{
+  "name": "CyberRakshak",
+  "description": "Your Digital Safety Shield — AI-powered cyber crime prevention, scam link and message analysis, UPI fraud protection, cyber crime reporting, and safety awareness platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
